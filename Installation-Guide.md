@@ -15,7 +15,7 @@ PS: you need your sponsor CCRI.
 
 3. It will open a page where you have to connect to your organization's email account and accept the Globus privacy policy
 
-# III.  Link your Globus and Compute Canada accounts:
+# III.  Link your Globus and Compute Canada accounts
 1. Once connect to Globus, go to the menu **'Account'** then in the submenu **'Link Another Identity'**
 and select “Compute Canada”. 
 
