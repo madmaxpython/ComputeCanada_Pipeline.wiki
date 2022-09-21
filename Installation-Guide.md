@@ -36,7 +36,7 @@ Last but not least, you should add your Compute Canada Cluster to your collectio
 
 <img src="https://user-images.githubusercontent.com/103222387/191569617-b3961bd9-5533-46bb-871d-33725d346b9f.png" alt="drawing" width="450"/>. 
 
-
+4. Select your Compute Canada on the pop-up page to allow the connection to the selected collection. 
 
 # IV.  Install Globus Connect Personnal (GCP)
 1. Install GCP here: [https://www.globus.org/globus-connect-personal](https://www.globus.org/globus-connect-personal) for your laptop OS (macOS, Windows, Linux)
