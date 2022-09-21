@@ -19,8 +19,7 @@ PS: you need your sponsor CCRI.
 1. Once connect to Globus, go to the menu **'Account'** then in the submenu **'Link Another Identity'**
 and select “Compute Canada”. 
 
-<img src="https://user-images.githubusercontent.com/103222387/191558193-1e3133aa-6588-441f-82b5-8fde9274f77e.png" alt="drawing" width="650"/>. 
-
+<img src="https://user-images.githubusercontent.com/103222387/191579173-c3a1078f-1b06-4bcb-a597-a50e9c0a8b34.png" alt="drawing" width="650"/>. 
 
 2. It should open a page that will allow you to link your Compute Canada and Globus account. 
 You can check that it works by checking the following:   
@@ -29,7 +28,8 @@ Under the “**Manage Identities**” menu, you should have both your institutio
 <img src="https://user-images.githubusercontent.com/103222387/191558594-90c399b9-2e1b-4aec-a7f5-3c680f4a3674.png" alt="drawing" width="650"/>. 
 
 Last but not least, you should add your Compute Canada Cluster to your collections:
-1. Go under **Collections**>**Search All Collections** (Top-right corner), and look for your cluster.
+1. Go under **Collections**>**Search All Collections** (Top-right corner), and look for your cluster. 
+
    _ex: "Compute Canada - Narval"_
 2.  Select the collection, and click "**Open in File Manager**". 
 3.  Press continue. 
