@@ -23,8 +23,9 @@ and select “Compute Canada”.
 
 2. It should open a page that will allow you to link your Compute Canada and Globus account. 
 You can check that it works by checking the following:   
-Under the “**Manage Identities**” menu, you should have both your institution and Compute Canada accounts. <br>
-<br><img src="https://user-images.githubusercontent.com/103222387/191558594-90c399b9-2e1b-4aec-a7f5-3c680f4a3674.png" alt="drawing" width="650"/>. 
+Under the “**Manage Identities**” menu, you should have both your institution and Compute Canada accounts. 
+
+<img src="https://user-images.githubusercontent.com/103222387/191558594-90c399b9-2e1b-4aec-a7f5-3c680f4a3674.png" alt="drawing" width="650"/>. 
 
 Last but not least, you should add your Compute Canada Cluster to your collections:
 1. Go under **Collections**>**Search All Collections** (Top-right corner), and look for your cluster.
