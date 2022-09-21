@@ -18,6 +18,7 @@ PS: you need your sponsor CCRI.
 # III.  Link your Globus and Compute Canada Account:
 1. Once connect to Globus, go to the menu **'Account'** then in the submenu **'Link Another Identity'**
 and select “Compute Canada”. 
+
 <img src="https://user-images.githubusercontent.com/103222387/191558193-1e3133aa-6588-441f-82b5-8fde9274f77e.png" alt="drawing" width="650"/>. 
 
 
