@@ -31,6 +31,13 @@ Under the “**Manage Identities**” menu, you should have both your institutio
 Last but not least, you should add your Compute Canada Cluster to your collections:
 1. Go under **Collections**>**Search All Collections** (Top-right corner), and look for your cluster.
    _ex: "Compute Canada - Narval"_
+2.  Select the collection, and click "**Open in File Manager**". 
+3.  Press continue. 
+
+<img src="https://user-images.githubusercontent.com/103222387/191569617-b3961bd9-5533-46bb-871d-33725d346b9f.png" alt="drawing" width="450"/>. 
+
+
+
 # IV.  Install Globus Connect Personnal (GCP)
 1. Install GCP here: [https://www.globus.org/globus-connect-personal](https://www.globus.org/globus-connect-personal) for your laptop OS (macOS, Windows, Linux)
 # V.  Allow GCP to access specific folder/hard drive
