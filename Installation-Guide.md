@@ -1,11 +1,13 @@
-To be able to use the Compute Canada Pipeline, several steps are required. You have to create a Globus account that should be linked to both your McGill and Compute Canada accounts. Hence, you will be able to send files to the Compute Canada supercomputer, like videos to be analyzed by DeepLabCut, or retrieve analyzed video
+To be able to use the Compute Canada Pipeline, several steps are required. You have to create a Globus account that should be linked to both your institution and Compute Canada accounts. Hence, you will be able to send files to the Compute Canada cluster, as videos to be analyzed by DeepLabCut, or retrieve tracking datas.
 
 # I.  Create a Compute Canada Account
 1. In order to use Compute Canada, you have to create an account at the following URL:
 [https://ccdb.computecanada.ca/account_application](https://ccdb.computecanada.ca/account_application). 
 2. Fill in your information. 
+
 PS: you need your sponsor CCRI. 
-**Important**: You have to wait for your account to be approved and Cecilia to approve the sponsorship before going to the next step
+
+**Important**: You need the approval of your sponsor for the sponsorship before going to the next step
 
 
 # II.  Link your Globus and Organization accounts
